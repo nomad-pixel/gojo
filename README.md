@@ -1,5 +1,9 @@
 # Gojo
 
+<p align="center">
+  <img src="gojo.gif" alt="Gojo Demo">
+</p>
+
 A JavaScript runtime built with Go, powered by [goja](https://github.com/dop251/goja).
 
 ## Overview
